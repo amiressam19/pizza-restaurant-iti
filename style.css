@@ -119,11 +119,11 @@ body{
     cursor: pointer;
 }
 
-/* restraunt logo */
-.restraunt-logo{
+/* restaurant logo */
+.restaurant-logo{
     width: 100%;
 }
-.restraunt-logo img{
+.restaurant-logo img{
     width: 100%;
     height: auto;
     object-fit: contain;
